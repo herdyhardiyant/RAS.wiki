@@ -18,8 +18,5 @@ Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player"
 
 EventSystem buat central komunikasi antar object, event disini mirip seperti sinyal radio. Misalnya ketika inventory penuh, event inventory penuh akan aktif dan object - object yang subscribe ke event ini bakal nerima notifnya dan berubah, UI keluar tanda Inventory Full, Karakter player jalannya jadi pincang gara gara inventory penuh.
 
-# Scripts
-Penjelasan singkat tentang Class dan Public Function ada di scriptnya langsung pake komen ///Summary. Ini lagi dibikin.
-
 
 
