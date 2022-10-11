@@ -1,6 +1,6 @@
 Welcome to the RAS wiki!
 
-`Setiap Main Branch update, wiki ini juga update`
+`Unity 2021.3.9f1`
 
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
