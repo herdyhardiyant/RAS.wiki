@@ -2,19 +2,21 @@ Welcome to the RAS wiki!
 
 `Unity 2021.3.12f1`
 
+Wiki in akan di-update setiap main branch update.
+
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
 
-* Characters -> Berisikan assets untuk membuat Player dan NPC
-* Controls -> Scripts Setting Input
-* DataStorage -> Scripts buat penyimpanan data
-* Environment -> untuk object - object yang bisa disentuh player.
+* Characters -> Assets untuk Player dan NPC
+* Controls -> Scripts untuk input player
+* Environment -> Assets untuk object benda yang di instantiate di World Space. Contohnya seperti mesin, material, modular object untuk level.
 * EventSystems -> Script untuk event
 * Externals -> Assets yang diimport dari luar
-* Scenes -> Global Scenes
+* Scenes -> Global Scenes.
 * UI -> Assets untuk membuat UI.
+* Settings -> Pengaturan - pengaturan game.
 
-# Event
+# Event System
 
 ![image](https://user-images.githubusercontent.com/54350341/194767457-b8cb439d-9008-4ac3-82dc-c9287ae6736a.png)
 
@@ -22,6 +24,7 @@ EventSystem buat central komunikasi antar object, event disini mirip seperti sin
 
 # UI
 Semua asset yang berhubungan dengan UI disimpan di dalam Folder UI. Tampilan UI mengikuti hasil prototype di Figma di bagian page Final Design [Prototype Figma](https://www.figma.com/file/Oau3vHf2IPVaFdJjXuu8MQ/Team-7-Proto?node-id=0%3A1)
+
 
 
 
