@@ -29,4 +29,4 @@ Semua asset yang berhubungan dengan UI disimpan di dalam Folder UI. Tampilan UI 
 ![image](https://user-images.githubusercontent.com/54350341/201482751-8554a4f1-0379-428f-98df-805510259ac9.png)
 Maksudnya, kumpulan scripts 'Player' butuh sesuatu dari scripts 'Controls'. Jadi ketika coding di file script yang termasuk dari bagian player, script dari 'Controls' atau referensinya bisa diakses di dalem script bagian dari 'Player'. Tapi dilihat dari panahnya cuman satu arah, jadi 'Controls' tidak bisa dapet referensi dari script di dalem 'Player'. Penamaan kumpulan script ini pake Assembly Definition, file yang punya icon potongan puzzle.
 
-Manfaatnya bikin ini yaitu: Encapsulation, Abstraction, dan mempercepat reload assembly
+Manfaatnya bikin ini yaitu: Encapsulation, Abstraction, dan mempercepat reload assembly.
