@@ -26,6 +26,3 @@ EventSystem buat central komunikasi antar object, event disini mirip seperti sin
 Semua asset yang berhubungan dengan UI disimpan di dalam Folder UI. Tampilan UI mengikuti hasil prototype di Figma di bagian page Final Design [Prototype Figma](https://www.figma.com/file/Oau3vHf2IPVaFdJjXuu8MQ/Team-7-Proto?node-id=0%3A1)
 
 
-
-
-
