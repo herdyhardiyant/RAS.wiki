@@ -24,7 +24,7 @@ Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player"
 
 ![image](https://user-images.githubusercontent.com/54350341/194767457-b8cb439d-9008-4ac3-82dc-c9287ae6736a.png)
 
-EventSystem buat central komunikasi antar object, event disini mirip seperti sinyal radio. Misalnya ketika inventory penuh, event inventory penuh akan aktif dan object - object yang subscribe ke event ini bakal nerima notifnya dan berubah, UI keluar tanda Inventory Full, Karakter player jalannya jadi pincang gara gara inventory penuh.
+EventSystem buat central komunikasi antar object, event disini mirip seperti sinyal radio. Misalnya ketika inventory penuh, event inventory yang menandakan inventory penuh akan aktif dan object - object yang subscribe ke event ini akan menerima notifnya dan berubah mengikuti event tersebut. Contoh lain yaitu misalnya ketika event Inventory Penuh aktif, UI yang subscribe ke event itu keluar tanda Inventory Full. Object lain yang subscribe juga misalnya Karakter player yang subscribe event, jalannya jadi pincang gara gara inventory penuh.
 
 # UI
 Semua asset yang berhubungan dengan UI disimpan di dalam Folder UI. Tampilan UI mengikuti hasil prototype di Figma di bagian page Final Design [Prototype Figma](https://www.figma.com/file/Oau3vHf2IPVaFdJjXuu8MQ/Team-7-Proto?node-id=0%3A1)
