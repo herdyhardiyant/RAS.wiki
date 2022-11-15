@@ -4,6 +4,10 @@ Welcome to the RAS wiki!
 
 Wiki ini akan selalu di-update setiap main branch update.
 
+Sebisa mungkin ikuti unity best practice.
+[Unity Best Practices](https://unity.com/how-to/organizing-your-project)
+
+
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
 
