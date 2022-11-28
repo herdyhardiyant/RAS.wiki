@@ -27,6 +27,7 @@ Layers yang dibuat oleh developer, bukan bawaan dari Unity. Berfungsi untuk meng
 ![image](https://user-images.githubusercontent.com/54350341/204181792-73848ccf-4262-4f78-a506-e811d7862e53.png)
 * Player -> Layer player
 * Pickup Item -> Layer benda - benda yang bisa diangkat dan dibawa player
+
 **Player diputuskan hubungannya dengan Pickup Item agar ketika player mengangkat benda itu, player tidak menjadi terbang!**
 
 # Folders di Assets Folder
