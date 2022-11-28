@@ -33,6 +33,8 @@ Layers yang dibuat oleh developer, bukan bawaan dari Unity. Berfungsi untuk meng
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
 
+* Adobe -> Plugin dari Adobe, jangan disentuh
+* Interfaces -> Script yang digunakan sebagai jembatan antara package dan Inversion of Control.
 * Characters -> Assets untuk Player dan NPC
 * Controls -> Scripts untuk input player
 * Environment -> Assets untuk object benda yang di instantiate di World Space. Contohnya seperti mesin, material, modular object untuk level.
