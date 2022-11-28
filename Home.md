@@ -28,7 +28,7 @@ Layers yang dibuat oleh developer, bukan bawaan dari Unity. Berfungsi untuk meng
 * Player -> Layer player
 * Pickup Item -> Layer benda - benda yang bisa diangkat dan dibawa player
 
-**Player diputuskan hubungannya dengan Pickup Item agar ketika player mengangkat benda itu, player tidak menjadi terbang!**
+**Player diputuskan hubungannya dengan Pickup Item agar ketika player mengangkat benda dengan layer Pickup Item, player tidak akan terpental**
 
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
