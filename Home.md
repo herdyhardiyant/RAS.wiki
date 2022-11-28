@@ -9,6 +9,19 @@ Sebisa mungkin ikuti unity best practice.
 
 Design Game RAS & TODO List -> [RAS Design](https://www.figma.com/file/PVd4YS1byFF8Pv11nNMVW4/RAS-to-do-List?node-id=0%3A1&t=SptCZ5Jo6LRMsn64-0)
 
+# Scenes
+* SampleScene -> Buat ngetes
+* RecyclingDemo -> Berisikan demo player mengangkat benda dan mendaur ulang sampai ke benda yang bisa dijual
+
+# Special Tags
+Special Tags untuk penanda game object yang dibuat secara custom.
+![image](https://user-images.githubusercontent.com/54350341/204181206-fdb91d51-94c7-443f-94ef-476b7a8a096d.png)
+* Machine -> Smelter untuk membakar sampah dan menjadi batangan
+* Crafting -> Khusus untuk Crafting Table, tempat player mengubah material menjadi benda siap dijual
+* Material -> Hasil dari sampah yang dilebur di Smelter, Material bisa diletakkan di Crafting Table
+* Trash -> Sampah, bisa dimasukkan ke smelter menjadi material
+* SellObject -> Benda yang bisa dijual, hasil dari Material di Crafting Table
+
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
 
