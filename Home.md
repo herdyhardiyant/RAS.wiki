@@ -22,6 +22,13 @@ Tags yang dibikin langsung dan bukan bawaan dari Unity.
 * Trash -> Sampah, bisa dimasukkan ke smelter menjadi material
 * SellObject -> Benda yang bisa dijual, hasil dari Material di Crafting Table
 
+# User Layers
+Layers yang dibuat oleh developer, bukan bawaan dari Unity. Berfungsi untuk mengatur hubungan Physics antara tiap layer.
+![image](https://user-images.githubusercontent.com/54350341/204181792-73848ccf-4262-4f78-a506-e811d7862e53.png)
+* Player -> Layer player
+* Pickup Item -> Layer benda - benda yang bisa diangkat dan dibawa player
+**Player diputuskan hubungannya dengan Pickup Item agar ketika player mengangkat benda itu, player tidak menjadi terbang!**
+
 # Folders di Assets Folder
 Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player" berisi 3d model player, prefab player, script player. Setiap Folder dikasih Assembly Definition biar script yang ada di folder itu tidak bisa akses script di luar itu, dependency nya cuman EventSystem dan Controls.
 
