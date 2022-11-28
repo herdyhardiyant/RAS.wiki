@@ -4,9 +4,6 @@ Welcome to the RAS wiki!
 
 Wiki ini akan selalu di-update setiap main branch update.
 
-Sebisa mungkin ikuti unity best practice.
-[Unity Best Practices](https://unity.com/how-to/organizing-your-project)
-
 Design Game RAS & TODO List -> [RAS Design](https://www.figma.com/file/PVd4YS1byFF8Pv11nNMVW4/RAS-to-do-List?node-id=0%3A1&t=SptCZ5Jo6LRMsn64-0)
 
 # Scenes
