@@ -14,7 +14,7 @@ Design Game RAS & TODO List -> [RAS Design](https://www.figma.com/file/PVd4YS1by
 * RecyclingDemo -> Berisikan demo player mengangkat benda dan mendaur ulang sampai ke benda yang bisa dijual
 
 # Special Tags
-Special Tags untuk penanda game object yang dibuat secara custom.
+Tags yang dibikin langsung dan bukan bawaan dari Unity.
 ![image](https://user-images.githubusercontent.com/54350341/204181206-fdb91d51-94c7-443f-94ef-476b7a8a096d.png)
 * Machine -> Smelter untuk membakar sampah dan menjadi batangan
 * Crafting -> Khusus untuk Crafting Table, tempat player mengubah material menjadi benda siap dijual
