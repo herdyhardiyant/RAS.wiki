@@ -6,6 +6,10 @@ Wiki ini akan selalu di-update setiap main branch update.
 
 Design Game RAS & TODO List -> [RAS Design](https://www.figma.com/file/PVd4YS1byFF8Pv11nNMVW4/RAS-to-do-List?node-id=0%3A1&t=SptCZ5Jo6LRMsn64-0)
 
+# Prefabs Penting
+* Pico untuk karakter player `Assets/Characters/Player/Prefab/Pico.prefab`
+* ObjectPool untuk Pooling object yang bisa diangkat player `Assets/Environment/Prefabs/ObjectPool.prefab`
+
 # Scenes
 * SampleScene -> Buat ngetes
 * RecyclingDemo -> Berisikan demo player mengangkat benda dan mendaur ulang sampai ke benda yang bisa dijual
