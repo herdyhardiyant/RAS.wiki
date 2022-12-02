@@ -46,6 +46,7 @@ Folder berisi asset - asset untuk membuat sebuah benda. Misalnya folder "Player"
 * Scenes -> Global Scenes.
 * UI -> Assets untuk membuat UI.
 * Settings -> Pengaturan - pengaturan game.
+* GameplayData -> Tempat untuk menyimpan data untuk gameplay player beserta event notifikasi ketika data berubah. Contohnya data pesanan pelanggan dan total uang yang didapatkan.
 
 # Event System
 
