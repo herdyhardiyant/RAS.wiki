@@ -14,8 +14,8 @@ prefab yang wajib untuk di-instantiate ketika game jalan.
 
 # Script singleton penting
 
-* ObjectPool.cs `Assets/Environment/Scripts`
-* PlayerGameplayData.cs `Assets/GameplayData`
+* ObjectPool.cs `Assets/Environment/Scripts` masuk ke DontDestroyOnLoad, instantiate dengan ObjectPool.prefab
+* PlayerGameplayData.cs `Assets/GameplayData` Script ini harus di-instantiate sekali setiap mulai level. Data yang disimpan bergantung level yang sedang dimainkan.
 
 # Scenes
 * SampleScene -> Buat ngetes
