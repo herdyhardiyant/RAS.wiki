@@ -10,7 +10,7 @@ Design Game RAS & TODO List -> [RAS Design](https://www.figma.com/file/PVd4YS1by
 prefab yang wajib untuk di-instantiate ketika game jalan.
 
 * Pico untuk karakter player `Assets/Characters/Player/Prefab/Pico.prefab`
-* ObjectPool untuk Pooling object yang bisa diangkat player `Assets/Environment/Prefabs/ObjectPool.prefab`
+* ObjectPool untuk Pooling object yang sering di-instantiate dan di-destroy `Assets/Environment/Prefabs/ObjectPool.prefab`
 
 # Script singleton penting
 
