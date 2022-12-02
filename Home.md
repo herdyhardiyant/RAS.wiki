@@ -12,6 +12,11 @@ prefab yang wajib untuk di-instantiate ketika game jalan.
 * Pico untuk karakter player `Assets/Characters/Player/Prefab/Pico.prefab`
 * ObjectPool untuk Pooling object yang bisa diangkat player `Assets/Environment/Prefabs/ObjectPool.prefab`
 
+# Script singleton penting
+
+* ObjectPool.cs `Assets/Environment/Scripts`
+* PlayerGameplayData.cs `Assets/GameplayData`
+
 # Scenes
 * SampleScene -> Buat ngetes
 * RecyclingDemo -> Berisikan demo player mengangkat benda dan mendaur ulang sampai ke benda yang bisa dijual
